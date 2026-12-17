@@ -25,7 +25,7 @@ Most public e-commerce datasets are either too small or already pre-cleaned. I b
 
 Use the interactive filters on the right panel of the dashboard to slice all five views simultaneously by **Category**, **Region**, and **Order Date**.
 
-![E-Commerce Executive Sales Dashboard](dashboard_preview.png)
+![E-Commerce Executive Sales Dashboard](assets/dashboard_preview.png)
 
 ---
 
@@ -99,7 +99,7 @@ Follow these steps to run the data generation and Snowflake ingestion pipeline o
 
 ### 2. Clone the Repository & Create a Virtual Environment
 ```bash
-git clone [https://github.com/Satya12319/ecommerce-cloud-data-pipeline-automated.git](https://github.com/Satya12319/ecommerce-cloud-data-pipeline-automated.git)
+git clone git clone https://github.com/Satya12319/ecommerce-cloud-data-pipeline-automated.git
 cd ecommerce-cloud-data-pipeline-automated
 
 # Create and activate virtual environment
@@ -168,7 +168,7 @@ GROUP BY REGION
 ORDER BY regional_revenue DESC;
 ```
 
-![Snowflake Query Verification](snowflake_proof.png)
+![Snowflake Query Verification](assets/snowflake_proof.png)
 
 </details>
 

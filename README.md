@@ -99,7 +99,7 @@ Follow these steps to run the data generation and Snowflake ingestion pipeline o
 
 ### 2. Clone the Repository & Create a Virtual Environment
 ```bash
-git clone git clone https://github.com/Satya12319/ecommerce-cloud-data-pipeline-automated.git
+git clone [https://github.com/Satya12319/ecommerce-cloud-data-pipeline-automated.git](https://github.com/Satya12319/ecommerce-cloud-data-pipeline-automated.git)
 cd ecommerce-cloud-data-pipeline-automated
 
 # Create and activate virtual environment
